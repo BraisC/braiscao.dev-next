@@ -1,6 +1,6 @@
 ---
 title: This Website!
-stack: React / Gatsby / Styled Components / Framer Motion
+stack: React / Next.js / Styled Components / Framer Motion
 image: image.png
 number: 4
 repo: https://github.com/BraisC/braiscao.dev
@@ -10,10 +10,11 @@ repo: https://github.com/BraisC/braiscao.dev
 
 Yep, this very website you are looking right now also served a purpose on my learning path, in
 this case I used it to learn <span>Gatsby</span>, keep practicing <span>React</span> with
-<span>Styled Components</span> and <span>Framer Motion</span> as animation library.
+<span>Styled Components</span> and <span>Framer Motion</span> as animation library. Later on I
+migrated it to <span>Next.js</span> using the <span>App Router</span>.
 
-It is a <span>SSG</span> website that reads data from <span>MDX</span> files at build time using
-<span>GraphQL</span> thanks to Gatsby data layer.
+It is a statically exported (<span>SSG</span>) website where <span>React Server Components</span>
+read the <span>MDX</span> files at build time, no GraphQL data layer needed.
 
 The website is hosted on <span>Netlify</span> implementing <span>continuous deployment</span>
 (CD) through the Github repo.
