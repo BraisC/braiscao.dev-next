@@ -40,10 +40,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/BraisC/braiscao.dev"
+    "url": "https://github.com/BraisC/braiscao.dev-next"
   },
   "bugs": {
-    "url": "https://github.com/BraisC/braiscao.dev/issues"
+    "url": "https://github.com/BraisC/braiscao.dev-next/issues"
   },
   "engines": {
     "node": ">=20.9"
