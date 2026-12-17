@@ -4,7 +4,10 @@ import React, { useEffect, useState, useRef, useCallback } from 'react';
 
 import './Typer.css';
 
-const Typer = ({ cursorColor = '#000000', ...props }) => {
+// Keep `props` as received: handleType depends on it, so a new object per
+// render (e.g. from rest destructuring) would restart the loop on every keystroke.
+const Typer = (props) => {
+  const cursorColor = props.cursorColor ?? '#000000';
   const [text, setText] = useState('');
   const [isDeleting, setIsDeleting] = useState(false);
   const [loopNum, setLoopNum] = useState(0);
