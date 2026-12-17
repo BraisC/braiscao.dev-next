@@ -58,6 +58,12 @@ const GlobalStyle = createGlobalStyle`
     font-feature-settings: 'kern', 'liga', 'clig', 'calt';
   }
 
+  /* Links look like their surrounding text unless a component styles them. */
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
   ::-moz-selection { background: var(--color-primary); }
   ::selection { background: var(--color-primary); }
 
