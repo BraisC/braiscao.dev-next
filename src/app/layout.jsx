@@ -3,6 +3,14 @@ import '@fortawesome/fontawesome-svg-core/styles.css';
 import { config } from '@fortawesome/fontawesome-svg-core';
 
 import StyledComponentsRegistry from '@/lib/StyledComponentsRegistry';
+import {
+  COLOR_BACKGROUND,
+  SHARE_TITLE,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TITLE,
+  SITE_URL,
+} from '@/lib/site';
 import Layout from '@/components/Layout';
 
 // Font Awesome CSS is imported above, so don't inject it at runtime.
@@ -15,26 +23,37 @@ const montserrat = Montserrat({
   variable: '--font-montserrat',
 });
 
-const description = 'Hi, I am Brais!';
-const shareTitle = 'Brais Cao - Front-end Developer';
+const shareImage = {
+  url: '/sharing.png',
+  width: 1356,
+  height: 697,
+  alt: SITE_TITLE,
+};
 
 export const metadata = {
-  metadataBase: new URL('https://braiscao.dev'),
-  title: 'Brais Cao - Frontend Engineer',
-  description,
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
   openGraph: {
-    title: shareTitle,
-    description,
+    title: SHARE_TITLE,
+    description: SITE_DESCRIPTION,
+    url: '/',
+    siteName: SITE_NAME,
+    locale: 'en_US',
     type: 'website',
-    images: '/sharing.png',
+    images: [shareImage],
   },
   twitter: {
     card: 'summary',
     creator: '@braisc',
-    title: shareTitle,
-    description,
-    images: '/sharing.png',
+    title: SHARE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [shareImage],
   },
+};
+
+export const viewport = {
+  themeColor: COLOR_BACKGROUND,
 };
 
 export default function RootLayout({ children }) {
