@@ -1,0 +1,51 @@
+{
+  "name": "braiscao.dev",
+  "private": true,
+  "description": "Brais Cao personal website",
+  "version": "0.2.0",
+  "author": "Brais Cao <braiscao.dev@gmail.com>",
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^7.3.1",
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
+    "@fortawesome/free-solid-svg-icons": "^7.3.1",
+    "@fortawesome/react-fontawesome": "^3.5.0",
+    "framer-motion": "^15.0.3",
+    "gray-matter": "^4.0.3",
+    "next": "^16.5.2",
+    "next-mdx-remote": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-scroll": "^1.9.3",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
+    "styled-components": "^6.7.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.0"
+  },
+  "keywords": [
+    "nextjs",
+    "portfolio",
+    "react"
+  ],
+  "license": "0BSD",
+  "scripts": {
+    "predev": "node scripts/build-images.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/build-images.mjs",
+    "build": "next build",
+    "serve": "npx serve@latest out",
+    "start": "npm run dev",
+    "format": "prettier --write \"**/*.{js,jsx,mjs,json,md,mdx}\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BraisC/braiscao.dev"
+  },
+  "bugs": {
+    "url": "https://github.com/BraisC/braiscao.dev/issues"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}
