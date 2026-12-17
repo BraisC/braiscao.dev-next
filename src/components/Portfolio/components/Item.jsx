@@ -27,14 +27,14 @@ const Image = styled.img`
   background-size: cover;
 `;
 
-const ProjectImage = ({ image, variant, sizes, ...props }) => (
+const ProjectImage = ({ image, variant, sizes, alt, ...props }) => (
   <Image
     src={image[variant].src}
     srcSet={image[variant].srcSet}
     sizes={sizes}
     width={image.width}
     height={image.height}
-    alt=""
+    alt={alt}
     loading="lazy"
     decoding="async"
     style={{ backgroundImage: `url(${image.placeholder})` }}
@@ -200,6 +200,7 @@ const Item = ({ data }) => {
           <ProjectImage
             image={data.image}
             variant="small"
+            alt={`${data.title} screenshot`}
             sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
           />
         )}
@@ -230,6 +231,7 @@ const Item = ({ data }) => {
             <ModalImage
               image={data.image}
               variant="big"
+              alt={`${data.title} screenshot`}
               sizes="(max-width: 600px) 100vw, 500px"
             />
           )}
