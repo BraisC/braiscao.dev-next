@@ -6,7 +6,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faChevronDown } from '@fortawesome/free-solid-svg-icons';
 import { Element, Link } from 'react-scroll';
 import Button from '../Button';
-import Typer from './components/Typer';
+import Typer from 'react-text-typist';
 
 const Wrapper = styled.div`
   display: flex;
@@ -121,7 +121,7 @@ const Home = () => (
         I am{' '}
         <StyledTyper
           cursorColor="#71e2a6"
-          pauseTimer={1000}
+          pauseTime={2000}
           sentences={[
             'a senior web developer.',
             'from Spain.',
