@@ -14,7 +14,7 @@ import ModalText from '@/components/Portfolio/components/ModalText';
 const CONTENT_DIR = path.join(process.cwd(), 'src/content');
 
 // Keep in sync with WIDTHS in scripts/build-images.mjs.
-const PORTFOLIO_IMAGE_WIDTHS = { small: [520, 1040], big: [600, 1200] };
+const PORTFOLIO_IMAGE_WIDTHS = { small: [520, 780, 1040], big: [600, 900, 1200] };
 
 async function renderMDX(source, components) {
   const { content } = await compileMDX({ source, components });

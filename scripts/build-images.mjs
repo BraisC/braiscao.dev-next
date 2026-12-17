@@ -9,7 +9,7 @@ import matter from 'gray-matter';
 import sharp from 'sharp';
 
 // Keep in sync with PORTFOLIO_IMAGE_WIDTHS in src/lib/content.js.
-const WIDTHS = [520, 600, 1040, 1200];
+const WIDTHS = [520, 600, 780, 900, 1040, 1200];
 const QUALITY = 80;
 
 const root = process.cwd();
