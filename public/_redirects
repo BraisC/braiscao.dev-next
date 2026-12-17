@@ -1,0 +1,4 @@
+# Netlify redirects (copied as-is to out/).
+
+# Gatsby served the CV from a hashed URL; keep old links working.
+/static/cao-gonzalez-brais-cv-62daaef03c078920125d77429105d0b9.pdf  /cao-gonzalez-brais-cv.pdf  301
