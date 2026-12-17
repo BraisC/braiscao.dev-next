@@ -17,8 +17,9 @@ const Wrapper = styled.div`
   height: 100vh;
   padding: 8rem 0;
 
+  /* Small viewport height: excludes mobile browser toolbars, known before JS runs. */
   @media only screen and (max-width: 900px) {
-    height: var(--app-height);
+    height: 100svh;
   }
 `;
 

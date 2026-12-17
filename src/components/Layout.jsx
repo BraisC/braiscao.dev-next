@@ -10,10 +10,6 @@ import MobileHeader from './MobileHeader';
 
 const GlobalStyle = createGlobalStyle`
   
-  :root {
-    --app-height: 100%;
-  }
-
   * {
     margin: 0;
     padding: 0;
@@ -97,15 +93,6 @@ const Layout = ({ children }) => {
     changeMobile();
     mediaQuery.addEventListener('change', changeMobile);
     return () => mediaQuery.removeEventListener('change', changeMobile);
-  }, []);
-
-  //Fix for height in mobile https://stackoverflow.com/a/50683190
-  const appHeight = () => {
-    document.documentElement.style.setProperty('--app-height', `${window.innerHeight}px`);
-  };
-
-  useEffect(() => {
-    appHeight();
   }, []);
 
   return (
