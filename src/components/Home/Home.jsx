@@ -137,7 +137,7 @@ const Home = () => (
         Let me show you my work
       </StyledButton>
       <ArrowLink to="portfolio" spy smooth duration={500} offset={-100}>
-        <Arrow icon={faChevronDown} />
+        <Arrow widthAuto icon={faChevronDown} />
       </ArrowLink>
     </Wrapper>
   </Element>

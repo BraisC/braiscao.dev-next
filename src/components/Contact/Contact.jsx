@@ -42,7 +42,7 @@ const Contact = () => (
           rel="noreferrer"
           aria-label="Telegram Link"
         >
-          <Icon icon={faTelegram} />
+          <Icon widthAuto icon={faTelegram} />
         </Link>
         <Link
           href="https://github.com/BraisC"
@@ -50,7 +50,7 @@ const Contact = () => (
           rel="noreferrer"
           aria-label="Github Link"
         >
-          <Icon icon={faGithub} />
+          <Icon widthAuto icon={faGithub} />
         </Link>
         <Link
           href="https://www.instagram.com/braiscao.dev/"
@@ -58,7 +58,7 @@ const Contact = () => (
           rel="noreferrer"
           aria-label="Instagram Link"
         >
-          <Icon icon={faInstagram} />
+          <Icon widthAuto icon={faInstagram} />
         </Link>
         <Link
           href="https://www.linkedin.com/in/brais-cao-gonzalez/?locale=en_US"
@@ -66,7 +66,7 @@ const Contact = () => (
           rel="noreferrer"
           aria-label="Linkedin Link"
         >
-          <Icon icon={faLinkedin} />
+          <Icon widthAuto icon={faLinkedin} />
         </Link>
         <Link
           href="mailto:braiscao.dev@gmail.com"
@@ -74,7 +74,7 @@ const Contact = () => (
           rel="noreferrer"
           aria-label="Mail Link"
         >
-          <Icon icon={faSquareEnvelope} />
+          <Icon widthAuto icon={faSquareEnvelope} />
         </Link>
       </Wrapper>
     </Section>

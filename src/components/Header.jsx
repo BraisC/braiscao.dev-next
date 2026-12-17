@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
 import Image from 'next/image';
-import { Link } from 'react-scroll';
+import { Link, scrollSpy } from 'react-scroll';
 import { LayoutGroup, motion } from 'framer-motion';
 import logo from '@/images/logo.png';
 
@@ -118,6 +118,11 @@ const Header = () => {
       setActive('about');
     }
   };
+
+  // react-scroll 1.9 no longer marks the current section on mount, only on scroll.
+  useEffect(() => {
+    scrollSpy.update();
+  }, []);
 
   useEffect(() => {
     window.addEventListener('scroll', handleScroll);

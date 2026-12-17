@@ -25,7 +25,7 @@ const Footer = () => (
   <Wrapper>
     <Content>
       <span>
-        Made with <Heart icon={faHeart} /> by Brais Cao ©{new Date().getFullYear()}
+        Made with <Heart widthAuto icon={faHeart} /> by Brais Cao ©{new Date().getFullYear()}
       </span>
     </Content>
   </Wrapper>
