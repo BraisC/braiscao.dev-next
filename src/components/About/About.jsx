@@ -6,7 +6,7 @@ import Section from '../Section';
 
 // `content` is the about.mdx file, compiled on the server (see lib/content.js).
 const About = ({ content }) => (
-  <Element name="about">
+  <Element name="about" id="about">
     <Section title="about" subTitle="In case you want to know me">
       {content}
 

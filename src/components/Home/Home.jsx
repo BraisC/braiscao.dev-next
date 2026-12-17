@@ -112,7 +112,7 @@ const StyledButton = styled(Button)`
 `;
 
 const Home = () => (
-  <Element name="home">
+  <Element name="home" id="home">
     <Wrapper>
       <StyledHeader>
         Hi, my name is <StyledName>Brais</StyledName>
@@ -133,10 +133,10 @@ const Home = () => (
         />
       </StyledSubTitle>
 
-      <StyledButton as={Link} to="portfolio" spy smooth duration={500} offset={-100}>
+      <StyledButton as={Link} to="portfolio" href="/#portfolio" spy smooth duration={500} offset={-100}>
         Let me show you my work
       </StyledButton>
-      <ArrowLink to="portfolio" spy smooth duration={500} offset={-100}>
+      <ArrowLink to="portfolio" href="/#portfolio" aria-label="Go to portfolio" spy smooth duration={500} offset={-100}>
         <Arrow widthAuto icon={faChevronDown} />
       </ArrowLink>
     </Wrapper>

@@ -33,7 +33,7 @@ const Link = styled.a`
 `;
 
 const Contact = () => (
-  <Element name="contact">
+  <Element name="contact" id="contact">
     <Section title="contact" subTitle="You can find me at these places">
       <Wrapper>
         <Link

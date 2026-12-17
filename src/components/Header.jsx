@@ -93,6 +93,7 @@ const MenuItemLink = (props) => {
     <>
       <StyledMenuItemLink
         to={props.value}
+        href={`/#${props.value}`}
         spy
         smooth
         duration={500}

@@ -67,7 +67,7 @@ const MenuLink = styled(Link)`
 
 const MenuItem = ({ value, route, closeMenu, ...rest }) => (
   <motion.li key={value} variants={itemVariants}>
-    <MenuLink onClick={closeMenu} to={route} {...rest}>
+    <MenuLink onClick={closeMenu} to={route} href={`/#${route}`} {...rest}>
       {value}
     </MenuLink>
   </motion.li>
