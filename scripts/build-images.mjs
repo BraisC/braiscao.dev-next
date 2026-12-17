@@ -1,6 +1,8 @@
 // Generates responsive WebP versions of the portfolio images into
-// public/generated/portfolio. Replaces gatsby-plugin-sharp, since static
-// export has no image optimization server. Runs before `dev` and `build`.
+// public/generated/portfolio, and the PWA manifest icons into
+// public/generated/icons. Replaces gatsby-plugin-sharp / gatsby-plugin-manifest,
+// since static export has no image optimization server.
+// Runs before `dev` and `build`.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import matter from 'gray-matter';
@@ -40,6 +42,23 @@ for (const slug of slugs) {
       .toFile(target);
     generated += 1;
   }
+}
+
+// Manifest icons, from the same source as the favicon (src/app/icon.png).
+// Keep in sync with src/app/manifest.js.
+const ICON_SIZES = [192, 512];
+const iconSource = path.join(root, 'src/app/icon.png');
+const iconDir = path.join(root, 'public/generated/icons');
+await fs.mkdir(iconDir, { recursive: true });
+const iconMtime = (await fs.stat(iconSource)).mtimeMs;
+
+for (const size of ICON_SIZES) {
+  const target = path.join(iconDir, `icon-${size}.png`);
+  const existing = await fs.stat(target).catch(() => null);
+  if (existing && existing.mtimeMs >= iconMtime) continue;
+
+  await sharp(iconSource).resize(size, size).png().toFile(target);
+  generated += 1;
 }
 
 console.log(`build-images: ${generated} image(s) generated, ${slugs.length} project(s) checked`);
